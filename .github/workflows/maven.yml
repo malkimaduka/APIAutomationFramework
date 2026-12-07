@@ -6,6 +6,8 @@ on:
     branches: [ "main" ]
   pull_request:
     branches: [ "main" ]
+  schedule:
+    - cron: 00 18 * * *
 
 jobs:
   build:
@@ -22,3 +24,9 @@ jobs:
         cache: maven
     - name: Execute Tests
       run: mvn clean test -Dsuite=suite
+
+    - name: Upload a Build Artifact
+      uses: actions/upload-artifact@v7.0.2
+      with:
+        name: Logs
+        path: log/
