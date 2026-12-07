@@ -1,0 +1,21 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Maven
+target/
+
+# Log files
+log/
+logs/
+*.log
+
+# Sensitive information
+.env
+secrets.properties
+
+# Operating system files
+.DS_Store
+Thumbs.db
