@@ -18,18 +18,11 @@ public class LoginAPITest {
                 ConfigReader.getUsername(),
                 ConfigReader.getPassword()
         );
-
         AuthService authservice = new AuthService();
-
         Response response = authservice.login(loginRequest);
-
         Assert.assertEquals(response.statusCode(), 200);
-
-        LoginResponse loginResponse =
-                response.as(LoginResponse.class);
-
+        LoginResponse loginResponse = response.as(LoginResponse.class);
         Assert.assertNotNull(loginResponse.getToken());
-
         Assert.assertEquals(
                 loginResponse.getEmail(),
                 ConfigReader.getEmail()
