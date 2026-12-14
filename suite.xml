@@ -8,17 +8,17 @@
 
         <classes>
             <class name="com.api.test.accountManagement.CreateSavingsAccountTest"/>
-            <class name="com.api.test.accountManagement.RetrieveAllUserAccountsTest "/>
-            <class name="com.api.test.authentication.accountCreation.AccountCreationTest "/>
-            <class name="com.api.test.authentication.accountCreation.AccountCreationWithExistingUserNameTest "/>
-            <class name="com.api.test.authentication.accountCreation.AccountCreationWithInvalidPasswordFormatTest "/>
-            <class name="com.api.test.authentication.ForgotPasswordTest "/>
+            <class name="com.api.test.accountManagement.RetrieveAllUserAccountsTest"/>
+            <class name="com.api.test.authentication.accountCreation.AccountCreationTest"/>
+            <class name="com.api.test.authentication.accountCreation.AccountCreationWithExistingUserNameTest"/>
+            <class name="com.api.test.authentication.accountCreation.AccountCreationWithInvalidPasswordFormatTest"/>
+            <class name="com.api.test.authentication.ForgotPasswordTest"/>
             <class name="com.api.test.authentication.login.LoginAPITest"/>
-            <class name="com.api.test.authentication.login.InvalidLoginTest "/>
-            <class name="com.api.test.transactionController.DepositAmountTest "/>
-            <class name="com.api.test.transactionController.TransactionHistoryTest "/>
-            <class name="com.api.test.transactionController.TransferAmountTest "/>
-            <class name="com.api.test.transactionController.WithdrawAmountTest "/>
+            <class name="com.api.test.authentication.login.InvalidLoginTest"/>
+            <class name="com.api.test.transactionController.DepositAmountTest"/>
+            <class name="com.api.test.transactionController.TransactionHistoryTest"/>
+            <class name="com.api.test.transactionController.TransferAmountTest"/>
+            <class name="com.api.test.transactionController.WithdrawAmountTest"/>
             <class name="com.api.test.userManagement.UpdateProfileTest"/>
             <class name="com.api.test.userManagement.GetProfileRequestTest"/>
         </classes>
