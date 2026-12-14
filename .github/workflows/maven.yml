@@ -8,9 +8,6 @@ on:
   pull_request:
     branches: ["main"]
 
-  schedule:
-    - cron: '00 18 * * *'
-
   workflow_dispatch:
 
 jobs:
