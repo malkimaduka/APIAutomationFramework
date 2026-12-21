@@ -26,7 +26,7 @@ These results describe a successful historical run, not a guarantee of future ex
 
 - Reusable service layer for authentication, account management, transactions and user profiles.
 - Centralised HTTP GET, POST and PUT request handling, query parameters and bearer-token authentication.
-- POJO request and response models with Jackson-based JSON mapping.
+- Request and response models with Jackson-based JSON mapping.
 - Positive and negative API scenarios with TestNG assertions.
 - Centralised test data and dynamic data generation using Datafaker.
 - Environment-based credential configuration and GitHub Secrets integration.
@@ -56,7 +56,7 @@ flowchart TD
     A[TestNG test suite] --> B[Test classes]
     B --> C[Service classes]
     B --> D[Test data and configuration]
-    B --> E[Request and response POJOs]
+    B --> E[Request and response models]
     C --> F[BaseService]
     F --> G[REST Assured and LoggingFilter]
     G --> H[Demo banking REST API]
@@ -81,8 +81,8 @@ APIAutomationFramework/
 │       │   ├── filters/          # LoggingFilter
 │       │   ├── listeners/        # TestListeners
 │       │   ├── models/
-│       │   │   ├── request/      # Request POJOs
-│       │   │   └── response/     # Response POJOs
+│       │   │   ├── request/      # Request models
+│       │   │   └── response/     # Response models
 │       │   └── test/
 │       │       ├── accountManagement/
 │       │       ├── authentication/
